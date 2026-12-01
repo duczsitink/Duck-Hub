@@ -9,7 +9,7 @@ local PlayerGui = player:WaitForChild("PlayerGui")
 
 local ADMIN_KEY = "Key_jndiji2@"
 
-local GET_KEY_LINK = https://sitetop.net/JtqJiK"
+local GET_KEY_LINK = "https://sitetop.net/JtqJiK"
 
 local HUB_LINK = "https://cdn.luaprotect.dev/u/2c4b47/TrQhGLajbtsI1znY"
 
